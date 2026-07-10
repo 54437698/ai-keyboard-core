@@ -1,7 +1,8 @@
 name: Llama-4096-Baker-FUTO
 on:
-  workflow_dispatch:
-
+  push:
+    branches:
+      - feature-ai-integration
 jobs:
   bake:
     runs-on: ubuntu-latest
